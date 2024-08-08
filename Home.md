@@ -1,4 +1,4 @@
-Welcome to the hit-queen-website wiki!
+Welcome to the Shit-queen-website wiki!
 
 As we all know, Shit is the greatest properties in the entire world! AW, pry the GREAT SHIT. As been told, every human-beans should must and only eat shit.
 
